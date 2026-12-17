@@ -1,0 +1,1 @@
+Channel =~ "Security" and (EventID in~ ("4656", "4663"))

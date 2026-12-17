@@ -1,0 +1,37 @@
+title: Suspicious LOLBin Execution and Scheduled Task Persistence
+id: 6d6c2c38-5d1f-4e92-9f4e-8f4d00000001
+status: test
+description: Detects suspicious execution or scheduled task persistence via rundll32.exe, mshta.exe, or schtasks.exe using scriptlet, remote URL, or task creation arguments while avoiding benign OS DLL calls such as AppX ShellRefresh.
+references:
+    - https://attack.mitre.org/techniques/T1218/005/
+    - https://attack.mitre.org/techniques/T1218/011/
+    - https://attack.mitre.org/techniques/T1053/005/
+author: Yser Aeon Culaste
+date: 2026-12-17
+tags:
+    - attack.execution
+    - attack.defense_evasion
+    - attack.persistence
+    - attack.t1218.005
+    - attack.t1218.011
+    - attack.t1053.005
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_image:
+        Image|endswith:
+            - '\rundll32.exe'
+            - '\mshta.exe'
+            - '\schtasks.exe'
+    selection_cmdline:
+        CommandLine|contains:
+            - 'javascript:'
+            - 'RunHTMLApplication'
+            - 'http://'
+            - 'https://'
+            - '/Create'
+    condition: selection_image and selection_cmdline
+falsepositives:
+    - Legitimate administrative scheduled task creation using /Create
+level: high

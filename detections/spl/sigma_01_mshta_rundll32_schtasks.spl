@@ -1,0 +1,1 @@
+Channel="Microsoft-Windows-Sysmon/Operational" EventID=1 Image IN ("*\\rundll32.exe", "*\\mshta.exe", "*\\schtasks.exe") CommandLine IN ("*javascript:*", "*RunHTMLApplication*", "*http://*", "*https://*", "*/Create*")

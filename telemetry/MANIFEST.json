@@ -1,0 +1,65 @@
+[
+    {
+        "filename":  "exec_persist_rundll32_mshta_scheduledtask_sysmon_1_3_11.evtx",
+        "local_path":  "telemetry/evtx/exec_persist_rundll32_mshta_scheduledtask_sysmon_1_3_11.evtx",
+        "upstream_repo":  "sbousseaden/EVTX-ATTACK-SAMPLES",
+        "upstream_path":  "Execution/exec_persist_rundll32_mshta_scheduledtask_sysmon_1_3_11.evtx",
+        "license":  "MIT",
+        "bytes":  69632,
+        "sha256":  "fb5679aec77dc45a35902f705b513811dfea0f2f93c9c8503464a20270c3222f"
+    },
+    {
+        "filename":  "CA_hashdump_4663_4656_lsass_access.evtx",
+        "local_path":  "telemetry/evtx/CA_hashdump_4663_4656_lsass_access.evtx",
+        "upstream_repo":  "sbousseaden/EVTX-ATTACK-SAMPLES",
+        "upstream_path":  "Credential Access/CA_hashdump_4663_4656_lsass_access.evtx",
+        "license":  "MIT",
+        "bytes":  69632,
+        "sha256":  "05fc4e1cf2a55b2b0c1623e4404e42f281dc68e0f024503527d19f3c065d39ac"
+    },
+    {
+        "filename":  "Network_Service_Guest_added_to_admins_4732.evtx",
+        "local_path":  "telemetry/evtx/Network_Service_Guest_added_to_admins_4732.evtx",
+        "upstream_repo":  "sbousseaden/EVTX-ATTACK-SAMPLES",
+        "upstream_path":  "Persistence/Network_Service_Guest_added_to_admins_4732.evtx",
+        "license":  "MIT",
+        "bytes":  69632,
+        "sha256":  "9619b9d9d7bb8a277080167ff639fd9162e3d88d61d674cf1606beadce17ea5a"
+    },
+    {
+        "filename":  "LM_PowershellRemoting_sysmon_1_wsmprovhost.evtx",
+        "local_path":  "telemetry/evtx/LM_PowershellRemoting_sysmon_1_wsmprovhost.evtx",
+        "upstream_repo":  "sbousseaden/EVTX-ATTACK-SAMPLES",
+        "upstream_path":  "Lateral Movement/LM_PowershellRemoting_sysmon_1_wsmprovhost.evtx",
+        "license":  "MIT",
+        "bytes":  69632,
+        "sha256":  "c890d2b67dc2902b2fa5a094e517674920911a15b273f43c674fbfaa69540658"
+    },
+    {
+        "filename":  "DE_104_system_log_cleared.evtx",
+        "local_path":  "telemetry/evtx/DE_104_system_log_cleared.evtx",
+        "upstream_repo":  "sbousseaden/EVTX-ATTACK-SAMPLES",
+        "upstream_path":  "Defense Evasion/DE_104_system_log_cleared.evtx",
+        "license":  "MIT",
+        "bytes":  69632,
+        "sha256":  "5579cdca073ee4864ea82d656aa2d25400b5c1e85b8e688db5d85f6dc558c2af"
+    },
+    {
+        "filename":  "DE_1102_security_log_cleared.evtx",
+        "local_path":  "telemetry/evtx/DE_1102_security_log_cleared.evtx",
+        "upstream_repo":  "sbousseaden/EVTX-ATTACK-SAMPLES",
+        "upstream_path":  "Defense Evasion/DE_1102_security_log_cleared.evtx",
+        "license":  "MIT",
+        "bytes":  1118208,
+        "sha256":  "a0615707b547a2ac254688fd725c3c590f62440fc9b7947c2843dd40498a39e8"
+    },
+    {
+        "filename":  "privesc_unquoted_svc_sysmon_1_11.evtx",
+        "local_path":  "telemetry/evtx/privesc_unquoted_svc_sysmon_1_11.evtx",
+        "upstream_repo":  "sbousseaden/EVTX-ATTACK-SAMPLES",
+        "upstream_path":  "Privilege Escalation/privesc_unquoted_svc_sysmon_1_11.evtx",
+        "license":  "MIT",
+        "bytes":  1118208,
+        "sha256":  "5b3bd618ff215254db994f223f1700082dbb1f339a651e1c89ae41d857edbcc2"
+    }
+]

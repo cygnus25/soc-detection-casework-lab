@@ -1,0 +1,1 @@
+Channel =~ "Microsoft-Windows-Sysmon/Operational" and (EventID == 1 and ParentImage endswith "\\wsmprovhost.exe")

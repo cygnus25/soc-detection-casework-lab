@@ -1,0 +1,1 @@
+Channel =~ "Microsoft-Windows-Sysmon/Operational" and (EventID == 1 and ((Image endswith "\\rundll32.exe" or Image endswith "\\mshta.exe" or Image endswith "\\schtasks.exe") and (CommandLine contains "javascript:" or CommandLine contains "RunHTMLApplication" or CommandLine contains "http://" or CommandLine contains "https://" or CommandLine contains "/Create")))

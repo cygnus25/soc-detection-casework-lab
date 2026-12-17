@@ -1,0 +1,22 @@
+title: Windows System or Security Event Log Cleared
+id: 6d6c2c38-5d1f-4e92-9f4e-8f4d00000005
+status: test
+description: Detects clearing of the Windows System event log (Event ID 104) or Security audit log (Event ID 1102), a common indicator of log tampering and defense evasion.
+references:
+    - https://attack.mitre.org/techniques/T1070/001/
+author: Yser Aeon Culaste
+date: 2026-12-17
+tags:
+    - attack.defense_evasion
+    - attack.t1070.001
+logsource:
+    product: windows
+detection:
+    selection:
+        EventID:
+            - 104
+            - 1102
+    condition: selection
+falsepositives:
+    - Authorised log rotation or backup archival tasks with documented maintenance tickets
+level: high

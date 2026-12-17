@@ -1,0 +1,23 @@
+title: Principal Added to Local Administrators Group
+id: 6d6c2c38-5d1f-4e92-9f4e-8f4d00000003
+status: test
+description: Detects additions to the built-in local Administrators security-enabled local group via Windows Security Event ID 4732.
+references:
+    - https://attack.mitre.org/techniques/T1098/
+author: Yser Aeon Culaste
+date: 2026-12-17
+tags:
+    - attack.persistence
+    - attack.privilege_escalation
+    - attack.t1098
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID: 4732
+        TargetUserName: Administrators
+    condition: selection
+falsepositives:
+    - Approved workstation or server administration changes tracked by change tickets
+level: high

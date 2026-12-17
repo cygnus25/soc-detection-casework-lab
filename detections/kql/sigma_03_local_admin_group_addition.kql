@@ -1,0 +1,1 @@
+Channel =~ "Security" and (EventID == 4732 and TargetUserName =~ "Administrators")

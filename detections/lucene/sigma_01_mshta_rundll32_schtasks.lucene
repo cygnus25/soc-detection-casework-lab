@@ -1,0 +1,1 @@
+Channel:Microsoft\-Windows\-Sysmon\/Operational AND (EventID:1 AND ((Image:(*\\rundll32.exe OR *\\mshta.exe OR *\\schtasks.exe)) AND (CommandLine:(*javascript\:* OR *RunHTMLApplication* OR *http\:\/\/* OR *https\:\/\/* OR *\/Create*))))

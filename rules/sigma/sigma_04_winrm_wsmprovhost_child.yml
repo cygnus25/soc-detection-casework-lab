@@ -1,0 +1,21 @@
+title: PowerShell Remoting Child Process Spawned by wsmprovhost
+id: 6d6c2c38-5d1f-4e92-9f4e-8f4d00000004
+status: test
+description: Detects child processes spawned by the Windows Remote Management host process (wsmprovhost.exe), indicating remote PowerShell execution or lateral movement.
+references:
+    - https://attack.mitre.org/techniques/T1021/006/
+author: Yser Aeon Culaste
+date: 2026-12-17
+tags:
+    - attack.lateral_movement
+    - attack.t1021.006
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection:
+        ParentImage|endswith: '\wsmprovhost.exe'
+    condition: selection
+falsepositives:
+    - Authorised remote WinRM administration and configuration management scripts
+level: medium

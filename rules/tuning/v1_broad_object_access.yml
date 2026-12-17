@@ -1,0 +1,21 @@
+title: Broad Windows Object Handle Access Baseline (Untuned v1)
+id: 6d6c2c38-5d1f-4e92-9f4e-8f4d00000102
+status: experimental
+description: Untuned v1 baseline matching all Windows Security object access events (4656, 4663) without ObjectType or ObjectName scoping. Used to benchmark false-positive noise reduction against sigma_02_lsass_credential_access.
+author: Yser Aeon Culaste
+date: 2026-12-17
+tags:
+    - attack.credential_access
+    - attack.t1003.001
+logsource:
+    product: windows
+    service: security
+detection:
+    selection:
+        EventID:
+            - 4656
+            - 4663
+    condition: selection
+falsepositives:
+    - High volume of routine Registry Key and File handle accesses by OS services such as svchost.exe
+level: low

@@ -1,0 +1,31 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Set up Python 3.11 and sync dependencies
+        run: uv sync --python 3.11
+
+      - name: Compile Sigma rules to KQL, SPL, and Lucene
+        run: uv run python -m soc_lab compile
+
+      - name: Replay EVTX corpus
+        run: uv run python -m soc_lab replay
+
+      - name: Run tuning benchmark
+        run: uv run python -m soc_lab tune-report
+
+      - name: Run pytest suite
+        run: uv run pytest -v
