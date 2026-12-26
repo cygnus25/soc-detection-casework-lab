@@ -4,6 +4,8 @@ A Windows detection engineering and incident-triage lab built on **213 real Wind
 
 Instead of synthetic JSON fixtures, every alert, timestamp, `EventRecordID`, SIEM query, and tuning metric in this repository is derived directly from real `.evtx` telemetry.
 
+![SOC Detection and Casework Lab: 98.2% FP reduction and 5-case EVTX detection matrix](assets/soc-casework-findings.svg)
+
 ## Architecture
 
 ```mermaid
